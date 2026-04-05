@@ -43,3 +43,6 @@ next-env.d.ts
 # Claude Code local config (machine-specific paths)
 .claude/
 .env
+
+# Supabase CLI temp files
+supabase/.temp/
